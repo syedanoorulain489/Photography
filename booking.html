@@ -1,20 +1,159 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Tell PixelFrame about your photography session, event, or creative project. This form is a frontend demonstration only."><meta name="theme-color" content="#151515"><title>Booking — PixelFrame Studio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Book your wedding, portrait, modest fashion, event, or commercial photography session with PixelFrame Studio via WhatsApp.">
+  <meta name="theme-color" content="#151515">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="PIXELFRAME">
+  <title>Booking — PixelFrame Studio</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><a class="brand" href="index.html" aria-label="PixelFrame home"><span class="brand-mark">P<span>F</span></span><span class="brand-name">PIXELFRAME<small>STUDIO</small></span></a><button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button><nav class="primary-nav" id="primary-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="portfolio.html">Portfolio</a><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html">Contact</a><a class="nav-cta" href="booking.html" aria-current="page">Book a session <span>↗</span></a></nav></header>
-<main id="main"><section class="form-page">
-  <div class="form-intro reveal"><p class="eyebrow">Good things start with hello</p><h1 class="display">Let's make room<br>for <em>your story.</em></h1><p>Tell us a little about what you're imagining. We'll follow up with thoughtful next steps. No pressure, ever.</p><div class="form-contact-note"><span>Prefer a note?</span><a class="text-link" href="mailto:hello@pixelframe.studio">hello@pixelframe.studio ↗</a></div></div>
-  <div class="form-panel reveal"><p class="eyebrow">A few helpful details</p><form class="validate-form" id="booking-form">
-    <div class="form-row"><label>Full name <span>*</span><input name="name" autocomplete="name" required minlength="2" placeholder="Your name"><small class="field-error"></small></label><label>Email address <span>*</span><input name="email" type="email" autocomplete="email" required placeholder="you@example.com"><small class="field-error"></small></label></div>
-    <div class="form-row"><label>Phone number <span>*</span><input name="phone" type="tel" autocomplete="tel" required minlength="7" placeholder="+1 (555) 000-0000"><small class="field-error"></small></label><label>Photography service <span>*</span><select name="service" required><option value="">Choose a service</option><option>Wedding photography</option><option>Portrait session</option><option>Fashion & editorial</option><option>Product photography</option><option>Corporate event</option><option>Commercial photography</option><option>Other / not sure yet</option></select><small class="field-error"></small></label></div>
-    <div class="form-row"><label>Preferred date <span>*</span><input name="date" type="date" required><small class="field-error"></small></label><label>Preferred time <span>*</span><select name="time" required><option value="">Choose a time</option><option>Morning (8 am – 12 pm)</option><option>Afternoon (12 pm – 4 pm)</option><option>Golden hour (4 pm – 7 pm)</option><option>Evening (after 7 pm)</option><option>Flexible</option></select><small class="field-error"></small></label></div>
-    <label>Event or session location <span>*</span><input name="location" autocomplete="street-address" required placeholder="City, venue, or somewhere in mind"><small class="field-error"></small></label>
-    <label>Anything else we should know? <textarea name="details" rows="4" placeholder="A few details about your plans, ideas, or questions…"></textarea></label>
-    <p class="form-disclaimer">This is a website demo. Your details stay in this browser and are not sent or stored anywhere.</p>
-    <button class="button button-dark form-submit" type="submit">Send an inquiry <span>↗</span></button><p class="form-result" role="status" aria-live="polite"></p>
-  </form></div>
-</section></main>
-<footer class="site-footer"><div class="footer-top"><a class="brand brand-footer" href="index.html"><span class="brand-mark">P<span>F</span></span><span class="brand-name">PIXELFRAME<small>STUDIO</small></span></a><p>Capturing moments,<br>creating memories.</p><a class="footer-email" href="mailto:hello@pixelframe.studio">hello@pixelframe.studio <span>↗</span></a></div><div class="footer-bottom"><span>© <span data-year></span> PixelFrame Studio</span><nav aria-label="Footer navigation"><a href="portfolio.html">Portfolio</a><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav><span>Made with care in Portland, OR</span></div></footer><button class="back-to-top" type="button" aria-label="Back to top">↑</button></body></html>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="PixelFrame home"><span class="brand-mark">P<span>F</span></span><span class="brand-name">PIXELFRAME<small>STUDIO</small></span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a class="nav-cta" href="booking.html" aria-current="page">Book a session <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="form-page">
+      <div class="form-intro reveal">
+        <p class="eyebrow">Good things start with hello</p>
+        <h1 class="display">Let's make room<br>for <em>your story.</em></h1>
+        <p>Share your event details below. Submitting opens WhatsApp with your booking inquiry ready to send directly to our studio.</p>
+        <div class="form-contact-note">
+          <span>Prefer a quick chat?</span>
+          <p class="form-note-copy">Tap the floating WhatsApp icon in the bottom-right corner to message our studio directly.</p>
+        </div>
+      </div>
+
+      <div class="form-panel reveal">
+        <div class="form-panel-head">
+          <p class="eyebrow">Booking inquiry details</p>
+          <button class="clear-prefs-btn" type="button" data-clear-prefs>Reset preferences</button>
+        </div>
+
+        <div class="saved-services-chips" id="booking-saved-services" hidden>
+          <span class="eyebrow">Your saved services</span>
+          <div class="chips-wrap" data-chips-wrap></div>
+        </div>
+
+        <form class="validate-form" id="booking-form" novalidate>
+          <div class="form-row">
+            <label>Customer Name <span>*</span>
+              <input name="name" autocomplete="name" required minlength="2" placeholder="Your full name">
+              <small class="field-error"></small>
+            </label>
+            <label>Phone Number <span>*</span>
+              <input name="phone" type="tel" autocomplete="tel" required minlength="7" pattern="[0-9+\s()-]{7,20}" placeholder="+92 300 0000000">
+              <small class="field-error"></small>
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label>Photography Service <span>*</span>
+              <select name="service" required>
+                <option value="">Choose a service</option>
+                <option>Wedding photography</option>
+                <option>Portrait session</option>
+                <option>Fashion &amp; editorial</option>
+                <option>Product photography</option>
+                <option>Corporate event</option>
+                <option>Commercial photography</option>
+                <option>Other / not sure yet</option>
+              </select>
+              <small class="field-error"></small>
+            </label>
+            <label>Event Date <span>*</span>
+              <input name="date" type="date" required>
+              <small class="field-error"></small>
+            </label>
+          </div>
+
+          <label>Event Location / Address <span>*</span>
+            <input name="location" autocomplete="street-address" required minlength="4" placeholder="City, venue name, or full address">
+            <small class="field-error"></small>
+          </label>
+
+          <div class="form-row pref-row">
+            <label>Preferred Time <small class="opt-label">(preference saved)</small>
+              <select name="time">
+                <option value="">Any / Flexible</option>
+                <option>Morning (8 am – 12 pm)</option>
+                <option>Afternoon (12 pm – 4 pm)</option>
+                <option>Golden hour (4 pm – 7 pm)</option>
+                <option>Evening (after 7 pm)</option>
+              </select>
+            </label>
+            <label>Coverage Style <small class="opt-label">(preference saved)</small>
+              <select name="package">
+                <option value="">Undecided / Discuss later</option>
+                <option>Essential Session</option>
+                <option>Signature Editorial</option>
+                <option>Full-Day Luxury Coverage</option>
+                <option>Multi-Day Event</option>
+              </select>
+            </label>
+          </div>
+
+          <label>Additional Message
+            <textarea name="details" rows="4" placeholder="Tell us about your event style, outfit palette, guest count, or special requests…"></textarea>
+          </label>
+
+          <p class="form-disclaimer">Privacy note: only non-personal booking preferences (service, time, and coverage style) are saved in your browser. Your name, phone number, address, and message are never stored—submitting opens WhatsApp so you can review and send directly.</p>
+          <button class="button button-whatsapp form-submit" type="submit">Send booking via WhatsApp <span>↗</span></button>
+          <div class="form-result" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a class="brand brand-footer" href="index.html"><span class="brand-mark">P<span>F</span></span><span class="brand-name">PIXELFRAME<small>STUDIO</small></span></a>
+        <p>Capturing Moments,<br>Creating Memories.</p>
+        <div class="footer-actions">
+          <a class="footer-email" href="contact.html">Contact studio <span>↗</span></a>
+          <button class="install-app-btn" type="button" data-install-app hidden>Install App <span>↓</span></button>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year></span> PixelFrame Studio</span>
+        <nav aria-label="Footer navigation">
+          <a href="portfolio.html">Portfolio</a>
+          <a href="services.html">Services</a>
+          <a href="about.html">About</a>
+          <a href="booking.html">Booking</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <button class="motion-toggle" type="button" data-motion-toggle aria-pressed="false">Animations: On</button>
+      </div>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/923707295078?text=Hello%20PIXELFRAME%20Studio%2C%20I%20would%20like%20to%20book%20a%20photography%20session." target="_blank" rel="noreferrer" aria-label="Chat with PixelFrame Studio on WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.04 2a9.89 9.89 0 0 0-8.43 15.08L2 22l5.06-1.56A9.88 9.88 0 1 0 12.04 2Zm5.78 13.97c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11a16.7 16.7 0 0 1-1.65-.61c-2.9-1.25-4.8-4.18-4.94-4.37-.15-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.14-.3.3-.13.59.17.29.75 1.24 1.62 2.01 1.11.99 2.05 1.3 2.34 1.44.29.15.46.12.63-.07.17-.19.72-.84.92-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.21.55.33.07.12.07.7-.17 1.38Z"/></svg>
+  </a>
+  <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
+</body>
+</html>

@@ -1,0 +1,56 @@
+{
+  "name": "PIXELFRAME Photography Studio",
+  "short_name": "PIXELFRAME",
+  "description": "Capturing Moments, Creating Memories. Elegant wedding, portrait, modest fashion, event, product, and commercial photography studio.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F8F7F4",
+  "theme_color": "#151515",
+  "lang": "en",
+  "categories": ["photography", "lifestyle", "business"],
+  "icons": [
+    {
+      "src": "images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "images/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Book a Session",
+      "short_name": "Book",
+      "description": "Open the WhatsApp booking inquiry form",
+      "url": "./booking.html",
+      "icons": [{ "src": "images/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Portfolio Gallery",
+      "short_name": "Portfolio",
+      "description": "Browse curated photography galleries",
+      "url": "./portfolio.html",
+      "icons": [{ "src": "images/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Contact Studio",
+      "short_name": "Contact",
+      "description": "Reach PIXELFRAME Studio via WhatsApp",
+      "url": "./contact.html",
+      "icons": [{ "src": "images/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

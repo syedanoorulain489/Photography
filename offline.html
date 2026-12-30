@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Offline page for PixelFrame Photography Studio.">
+  <meta name="theme-color" content="#151515">
+  <title>Offline — PixelFrame Studio</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="offline-body">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header site-header-solid">
+    <a class="brand" href="index.html" aria-label="PixelFrame home">
+      <span class="brand-mark">P<span>F</span></span>
+      <span class="brand-name">PIXELFRAME<small>STUDIO</small></span>
+    </a>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a class="nav-cta" href="booking.html">Book a session <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main" class="offline-main">
+    <div class="offline-card">
+      <p class="eyebrow">You are currently offline</p>
+      <h1 class="display">Quietly waiting<br>for your <em>connection.</em></h1>
+      <p class="offline-copy">It looks like your device lost internet access. You can still browse cached PixelFrame pages, or reconnect to reach us on WhatsApp.</p>
+      <div class="offline-actions">
+        <button class="button button-dark" type="button" onclick="window.location.reload()">Try again <span>↻</span></button>
+        <a class="button button-outline-dark" href="index.html">Return home <span>↗</span></a>
+      </div>
+      <div class="offline-links" aria-label="Cached studio pages">
+        <a href="portfolio.html">Portfolio</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="booking.html">Booking</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-bottom">
+      <span>© <span data-year></span> PixelFrame Studio</span>
+      <span>Capturing Moments, Creating Memories.</span>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/923707295078?text=Hello%20PIXELFRAME%20Studio%2C%20I%20would%20like%20to%20inquire%20about%20photography%20services." target="_blank" rel="noreferrer" aria-label="Chat with PixelFrame Studio on WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.04 2a9.89 9.89 0 0 0-8.43 15.08L2 22l5.06-1.56A9.88 9.88 0 1 0 12.04 2Zm5.78 13.97c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11a16.7 16.7 0 0 1-1.65-.61c-2.9-1.25-4.8-4.18-4.94-4.37-.15-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.14-.3.3-.13.59.17.29.75 1.24 1.62 2.01 1.11.99 2.05 1.3 2.34 1.44.29.15.46.12.63-.07.17-.19.72-.84.92-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.21.55.33.07.12.07.7-.17 1.38Z"/></svg>
+  </a>
+  <script src="script.js" defer></script>
+</body>
+</html>

@@ -3,9 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="PixelFrame is an independent photography studio creating thoughtful wedding, portrait, fashion and commercial imagery.">
+  <meta name="description" content="PixelFrame is a luxury photography studio specializing in modest fashion, weddings, portraits, events, and commercial imagery.">
   <meta name="theme-color" content="#151515">
-  <title>PixelFrame — Photography with feeling</title>
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="PIXELFRAME">
+  <title>PixelFrame — Capturing Moments, Creating Memories</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
@@ -18,74 +25,168 @@
     <a class="brand" href="index.html" aria-label="PixelFrame home"><span class="brand-mark">P<span>F</span></span><span class="brand-name">PIXELFRAME<small>STUDIO</small></span></a>
     <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
     <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
-      <a href="index.html" aria-current="page">Home</a><a href="portfolio.html">Portfolio</a><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html">Contact</a><a class="nav-cta" href="booking.html">Book a session <span>↗</span></a>
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a class="nav-cta" href="booking.html">Book a session <span>↗</span></a>
     </nav>
   </header>
   <main id="main">
     <section class="hero hero-home">
-      <div class="hero-image" role="img" aria-label="Newlyweds sharing a quiet moment in a sunlit garden"></div>
+      <div class="hero-image" role="img" aria-label="Bride and groom bathed in warm golden backlight on their wedding day, framed with timeless editorial composition"></div>
       <div class="hero-content reveal">
         <p class="eyebrow eyebrow-light">Independent photography studio · Est. 2012</p>
         <h1>Every frame<br>tells a <em>story.</em></h1>
-        <p>Honest moments, artfully seen. We make photographs that feel like the day they came from.</p>
-        <a class="button button-light" href="portfolio.html">Explore our work <span>↗</span></a>
+        <p>Capturing Moments, Creating Memories. Refined wedding, portrait, modest fashion, and event photography with timeless editorial grace.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="portfolio.html">Explore our work <span>↗</span></a>
+        </div>
       </div>
-      <span class="hero-index">01 — 06</span><a class="hero-scroll" href="#intro">Scroll to discover <span>↓</span></a>
+      <span class="hero-index">01 — 06</span>
+      <a class="hero-scroll" href="#intro">Scroll to discover <span>↓</span></a>
     </section>
 
     <section class="intro section-pad" id="intro">
-      <div class="section-kicker reveal"><span>01 / A little about us</span><span>Portland · Available worldwide</span></div>
-      <div class="intro-grid">
-        <h2 class="display reveal">We believe the best photographs don't just show you <em>what happened.</em></h2>
-        <div class="intro-copy reveal"><p>They take you back to how it felt. PixelFrame is a small, close-knit studio for people and brands who value considered images, real connection, and the beauty in-between.</p><a class="text-link" href="about.html">Get to know the studio <span>↗</span></a></div>
+      <div class="container">
+        <div class="section-kicker reveal"><span>01 / A little about us</span><span>Fine-art editorial · Available worldwide</span></div>
+        <div class="intro-grid">
+          <h2 class="display reveal">We believe the best photographs don't just show you <em>what happened.</em></h2>
+          <div class="intro-copy reveal">
+            <p>They take you back to how it felt. PixelFrame is a boutique photography studio dedicated to graceful storytelling, modest elegance, real connection, and timeless composition.</p>
+            <a class="text-link" href="about.html">Get to know the studio <span>↗</span></a>
+          </div>
+        </div>
       </div>
     </section>
 
     <section class="category-section section-pad">
-      <div class="section-heading reveal"><div><p class="eyebrow">A world in every frame</p><h2 class="display">Made for the <em>moments</em> that matter.</h2></div><a class="text-link" href="services.html">All services <span>↗</span></a></div>
-      <div class="category-grid">
-        <a class="category-card category-large reveal" href="portfolio.html#gallery"><img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=1200&q=85" alt="Bride and groom embracing outdoors on their wedding day"><span class="category-number">01</span><span class="category-label"><strong>Weddings</strong><small>Love, without the posing</small></span></a>
-        <a class="category-card reveal" href="portfolio.html#gallery"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=85" alt="Expressive natural-light portrait of a woman"><span class="category-number">02</span><span class="category-label"><strong>Portraits</strong><small>The person behind the picture</small></span></a>
-        <a class="category-card reveal" href="portfolio.html#gallery"><img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=900&q=85" alt="Fashion model photographed in a sculptural editorial pose"><span class="category-number">03</span><span class="category-label"><strong>Fashion</strong><small>Stories with a point of view</small></span></a>
-        <a class="category-card reveal" href="portfolio.html#gallery"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85" alt="Bright red sneaker photographed as a colorful product still life"><span class="category-number">04</span><span class="category-label"><strong>Commercial</strong><small>Made to make you look twice</small></span></a>
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow">A world in every frame</p><h2 class="display">Made for the <em>moments</em> that matter.</h2></div>
+          <a class="text-link" href="services.html">All services <span>↗</span></a>
+        </div>
+        <div class="category-grid">
+          <a class="category-card category-large reveal" href="portfolio.html?filter=wedding#gallery">
+            <img src="images/cat-wedding.jpg" alt="Bride in long lace sleeves and groom in a tailored black suit holding hands in golden garden sunlight" loading="lazy">
+            <span class="category-number">01</span>
+            <span class="category-label"><strong>Weddings</strong><small>Graceful celebrations &amp; quiet vows</small></span>
+          </a>
+          <a class="category-card reveal" href="portfolio.html?filter=portrait#gallery">
+            <img src="images/cat-portrait.jpg" alt="Dramatic studio portrait of a gentleman wearing a textured charcoal knit collar against a dark backdrop" class="img-top" loading="lazy">
+            <span class="category-number">02</span>
+            <span class="category-label"><strong>Portraits</strong><small>Poised studio &amp; natural-light studies</small></span>
+          </a>
+          <a class="category-card reveal" href="portfolio.html?filter=fashion#gallery">
+            <img src="images/cat-fashion.jpg" alt="Modest editorial fashion portrait of a woman in a tailored belted blue trench coat and headscarf outside Milan Cathedral" class="img-top" loading="lazy">
+            <span class="category-number">03</span>
+            <span class="category-label"><strong>Fashion</strong><small>Modest, sophisticated styling</small></span>
+          </a>
+          <a class="category-card reveal" href="portfolio.html?filter=product#gallery">
+            <img src="images/cat-commercial.jpg" alt="Luxury mechanical wristwatch with leather strap reflected on a glossy midnight-black studio surface" loading="lazy">
+            <span class="category-number">04</span>
+            <span class="category-label"><strong>Commercial</strong><small>Refined imagery for modern brands</small></span>
+          </a>
+        </div>
       </div>
     </section>
 
     <section class="featured section-pad">
-      <div class="section-heading reveal"><div><p class="eyebrow">A few recent favorites</p><h2 class="display">Selected <em>stories.</em></h2></div><a class="text-link" href="portfolio.html">View the portfolio <span>↗</span></a></div>
-      <div class="featured-grid">
-        <a class="featured-image feature-tall reveal" href="portfolio.html#gallery"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1100&q=85" alt="Wedding couple celebrating beneath a canopy of warm lights"><span>01 / The beginning of everything</span></a>
-        <a class="featured-image feature-wide reveal" href="portfolio.html#gallery"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1100&q=85" alt="Sunlit editorial portrait in a field"><span>02 / A softer kind of light</span></a>
-        <a class="featured-image feature-small reveal" href="portfolio.html#gallery"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=900&q=85" alt="Fashion editorial showing a carefully styled outfit"><span>03 / Form & feeling</span></a>
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow">A few recent favorites</p><h2 class="display">Selected <em>stories.</em></h2></div>
+          <a class="text-link" href="portfolio.html">View the portfolio <span>↗</span></a>
+        </div>
+        <div class="featured-grid">
+          <a class="featured-image feature-tall reveal" href="portfolio.html?filter=fashion#gallery">
+            <img src="images/feat-traditional.jpg" alt="Woman photographed outdoors in a graceful modest ivory and mint traditional outfit with flowing dupatta" class="img-top" loading="lazy">
+            <span>01 / Traditional grace &amp; couture</span>
+          </a>
+          <a class="featured-image feature-wide reveal" href="portfolio.html?filter=portrait#gallery">
+            <img src="images/feat-suit.jpg" alt="Tailored menswear editorial showing a gentleman buttoning a crisp midnight-blue formal suit" class="img-upper" loading="lazy">
+            <span>02 / Classic tailoring &amp; form</span>
+          </a>
+          <a class="featured-image feature-small reveal" href="portfolio.html?filter=event#gallery">
+            <img src="images/feat-event.jpg" alt="Grand ballroom wedding reception hall dressed with crystal chandeliers, gold chairs, and champagne table linens" loading="lazy">
+            <span>03 / Grand evening celebrations</span>
+          </a>
+        </div>
       </div>
     </section>
 
     <section class="studio-note">
-      <div class="studio-photo reveal"><img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1200&q=85" alt="A photographer's camera ready for a creative portrait session"></div>
-      <div class="studio-copy reveal"><p class="eyebrow">A studio with heart</p><h2 class="display">Good work starts with <em>good people.</em></h2><p>We show up curious, stay a little longer, and make room for the unexpected. The result is imagery that feels considered but never overworked.</p><a class="button button-dark" href="about.html">Meet PixelFrame <span>↗</span></a></div>
+      <div class="studio-photo reveal"><img src="images/studio-workspace.jpg" alt="Professional photography studio equipped with softboxes, lighting rigs, and a seamless white backdrop" loading="lazy"></div>
+      <div class="studio-copy reveal">
+        <p class="eyebrow">A studio with heart</p>
+        <h2 class="display">Good work starts with <em>good people.</em></h2>
+        <p>We show up prepared, stay attentive to every detail, and create a calm, respectful environment for individuals, families, and brands. The result is refined imagery that feels natural and enduring.</p>
+        <a class="button button-dark" href="about.html">Meet PixelFrame <span>↗</span></a>
+      </div>
     </section>
 
     <section class="services-strip section-pad">
-      <div class="section-heading reveal"><div><p class="eyebrow">What we do</p><h2 class="display">Made with intention.<br><em>Made to last.</em></h2></div><p class="heading-aside">From the first conversation to the final frame, we're here to make the process feel as good as the photographs.</p></div>
-      <div class="service-list">
-        <a href="services.html#weddings"><span class="service-no">01</span><span class="service-title">Wedding stories</span><span class="service-note">The honest, beautiful in-between</span><span class="service-arrow">↗</span></a>
-        <a href="services.html#portraits"><span class="service-no">02</span><span class="service-title">Portrait sessions</span><span class="service-note">People, just as they are</span><span class="service-arrow">↗</span></a>
-        <a href="services.html#fashion"><span class="service-no">03</span><span class="service-title">Fashion & editorial</span><span class="service-note">A little different by design</span><span class="service-arrow">↗</span></a>
-        <a href="services.html#commercial"><span class="service-no">04</span><span class="service-title">Commercial & events</span><span class="service-note">Images with a little more purpose</span><span class="service-arrow">↗</span></a>
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow">What we do</p><h2 class="display">Made with intention.<br><em>Made to last.</em></h2></div>
+          <p class="heading-aside">From the first conversation to your final hand-edited gallery, we make every step effortless and thoughtful.</p>
+        </div>
+        <div class="service-list">
+          <a href="services.html#weddings"><span class="service-no">01</span><span class="service-title">Wedding stories</span><span class="service-note">Graceful ceremonies &amp; receptions</span><span class="service-arrow">↗</span></a>
+          <a href="services.html#portraits"><span class="service-no">02</span><span class="service-title">Portrait sessions</span><span class="service-note">Timeless, dignified elegance</span><span class="service-arrow">↗</span></a>
+          <a href="services.html#fashion"><span class="service-no">03</span><span class="service-title">Modest fashion &amp; couture</span><span class="service-note">Formal gowns, suits &amp; traditional wear</span><span class="service-arrow">↗</span></a>
+          <a href="services.html#events"><span class="service-no">04</span><span class="service-title">Events &amp; commercial</span><span class="service-note">Celebrations, galas &amp; luxury products</span><span class="service-arrow">↗</span></a>
+        </div>
+        <a class="text-link services-link" href="services.html">Discover all services <span>↗</span></a>
       </div>
-      <a class="text-link services-link" href="services.html">Discover all services <span>↗</span></a>
     </section>
 
     <section class="quote-section">
-      <div class="quote-mark">“</div><blockquote>Somehow, they made the photographs feel even more like <em>us</em> than the day itself.</blockquote><p class="quote-credit">MAYA & JAMES <span>·</span> WEDDING CLIENTS, 2024</p><div class="quote-pips" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="quote-mark">“</div>
+      <blockquote>Somehow, they made the photographs feel even more timeless and graceful than the day itself.</blockquote>
+      <p class="quote-credit">AYESHA &amp; OMAR <span>·</span> WEDDING CLIENTS, 2025</p>
+      <div class="quote-pips" aria-hidden="true"><i></i><i></i><i></i></div>
     </section>
 
-    <section class="cta-band"><div class="cta-inner reveal"><p class="eyebrow eyebrow-light">The next story could be yours</p><h2 class="display">Let's make something <em>meaningful.</em></h2><p>Tell us what you're dreaming up. We'd love to hear about it.</p><a class="button button-light" href="booking.html">Start a conversation <span>↗</span></a></div></section>
+    <section class="cta-band">
+      <div class="cta-inner reveal">
+        <p class="eyebrow eyebrow-light">The next story could be yours</p>
+        <h2 class="display">Let's make something <em>meaningful.</em></h2>
+        <p>Reserve your date online or start a direct conversation with our studio using the floating WhatsApp icon.</p>
+        <div class="cta-actions">
+          <a class="button button-light" href="booking.html">Book a session <span>↗</span></a>
+        </div>
+      </div>
+    </section>
   </main>
+
   <footer class="site-footer">
-    <div class="footer-top"><a class="brand brand-footer" href="index.html"><span class="brand-mark">P<span>F</span></span><span class="brand-name">PIXELFRAME<small>STUDIO</small></span></a><p>Capturing moments,<br>creating memories.</p><a class="footer-email" href="mailto:hello@pixelframe.studio">hello@pixelframe.studio <span>↗</span></a></div>
-    <div class="footer-bottom"><span>© <span data-year></span> PixelFrame Studio</span><nav aria-label="Footer navigation"><a href="portfolio.html">Portfolio</a><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav><span>Made with care in Portland, OR</span></div>
+    <div class="container">
+      <div class="footer-top">
+        <a class="brand brand-footer" href="index.html"><span class="brand-mark">P<span>F</span></span><span class="brand-name">PIXELFRAME<small>STUDIO</small></span></a>
+        <p>Capturing Moments,<br>Creating Memories.</p>
+        <div class="footer-actions">
+          <a class="footer-email" href="booking.html">Book a session <span>↗</span></a>
+          <button class="install-app-btn" type="button" data-install-app hidden>Install App <span>↓</span></button>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year></span> PixelFrame Studio</span>
+        <nav aria-label="Footer navigation">
+          <a href="portfolio.html">Portfolio</a>
+          <a href="services.html">Services</a>
+          <a href="about.html">About</a>
+          <a href="booking.html">Booking</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <button class="motion-toggle" type="button" data-motion-toggle aria-pressed="false">Animations: On</button>
+      </div>
+    </div>
   </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/923707295078?text=Hello%20PIXELFRAME%20Studio%2C%20I%20would%20like%20to%20inquire%20about%20photography%20services." target="_blank" rel="noreferrer" aria-label="Chat with PixelFrame Studio on WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.04 2a9.89 9.89 0 0 0-8.43 15.08L2 22l5.06-1.56A9.88 9.88 0 1 0 12.04 2Zm5.78 13.97c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11a16.7 16.7 0 0 1-1.65-.61c-2.9-1.25-4.8-4.18-4.94-4.37-.15-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.14-.3.3-.13.59.17.29.75 1.24 1.62 2.01 1.11.99 2.05 1.3 2.34 1.44.29.15.46.12.63-.07.17-.19.72-.84.92-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.21.55.33.07.12.07.7-.17 1.38Z"/></svg>
+  </a>
   <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
 </body>
 </html>
